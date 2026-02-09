@@ -1,0 +1,118 @@
+#bar-1 {
+    margin-top: 20px;
+}
+#bar-2 {
+    text-align: left;
+}
+#bar-3 {
+    margin-top: 15px;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+}
+#top-bar {
+    height: 35vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+#bar-4 {
+    background-image: url("../assets/main.jpg");
+    background-size: cover;
+    background-position: bottom;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 15px;
+    padding-top: 25px;
+    height: 65vh;
+}
+#final-bar {
+    position: absolute;
+    bottom: 20px;
+}
+#mission {
+    text-align: right;
+}
+
+#title-logo {
+    height: 25px;
+    margin-right: 5px;
+}
+#projects-bar {
+    color: white;
+    text-align: right;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+#projects-header {
+    margin-bottom: 5px;
+}
+#project-link {
+    display: flex;
+    width: fit-content;
+    align-items: center;
+    border-bottom: 1px solid white;
+    height: 40px;
+    font-weight: 600;
+}
+.project-arrow {
+    margin-left: 5px;
+}
+
+#project-link-portfolio {
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    margin-top: 10px;
+}
+
+#request-project {
+    text-decoration: none;
+    background: -webkit-linear-gradient(right, var(--red), var(--purple));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: bold;
+}
+
+#email {
+    color: white;
+}
+
+
+@media screen and (min-width: 500px) {
+    #title-logo {
+        height: 45px;
+    }
+    #project-link-portfolio {
+        font-size: 20px;
+    }
+    #bar-4 {
+        padding-top: 35px;
+    }
+    #project-link {
+        height: 50px;
+    }
+}
+
+@media screen and (min-width: 1200px) {
+    #title-logo {
+        height: 70px;
+        margin-right: 15px;
+    }
+    #project-link-portfolio {
+        font-size: 14px;
+    }
+    #project-link {
+        height: 40px;
+    }
+    #bar-3 {
+        margin-top: 0;
+    }
+    #final-bar {
+        bottom: 30px;
+    }
+}
