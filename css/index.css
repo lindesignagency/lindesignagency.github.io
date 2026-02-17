@@ -52,14 +52,33 @@
 }
 #project-link {
     display: flex;
-    width: fit-content;
+    width: 200px;
     align-items: center;
+    justify-content: end;
     border-bottom: 1px solid white;
     height: 40px;
     font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+#project-link-portfolio {
+    transition: 0.2s;
 }
 .project-arrow {
-    margin-left: 5px;
+    margin-left: -15px;
+    opacity: 0;
+    transition: 0.2s;
+}
+
+#project-link:hover .project-arrow {
+    margin-left: 10px;
+    opacity: 100;
+}
+#project-link:hover {
+    color: var(--red);
+}
+#project-link-portfolio:hover {
+    color: var(--purple);
 }
 
 #project-link-portfolio {
@@ -76,6 +95,10 @@
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     font-weight: bold;
+    transition: 0.3s;
+}
+#request-project:hover {
+    border-bottom: 2px solid white;
 }
 
 #email {
@@ -114,5 +137,8 @@
     }
     #final-bar {
         bottom: 30px;
+    }
+    #email {
+        margin-top: 10px;
     }
 }
